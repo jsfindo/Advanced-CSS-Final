@@ -1,0 +1,333 @@
+/* =============================================
+   PORTFOLIO — styles.css
+   Matches desktop / tablet / mobile mockups
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500;600&display=swap');
+
+/* ---------- Reset & base ---------- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  color: #222;
+  background: #fff;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* ---------- Shared section colours ---------- */
+.contact,
+.aboutme {
+  background-color: #00a5a8;   /* teal matching the mockup */
+  color: #fff;
+}
+
+.main {
+  background-color: #f0f0f0;
+  padding: 32px 24px 48px;
+}
+
+/* =============================================
+   ABOUT ME section
+   ============================================= */
+.aboutme {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  justify-content: center;
+  gap: 0;
+  min-height: 280px;
+}
+
+/* Left: photo + name overlay */
+.imgpart {
+  position: relative;
+  flex: 0 0 auto;
+  padding: 0;
+}
+
+.imgpart img {
+  display: block;
+  width: 280px;
+  height: 100%;
+  min-height: 260px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.name {
+  position: absolute;
+  bottom: 12px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 1.3rem;
+  color: #fff;
+  text-shadow: 0 1px 4px rgba(0,0,0,.55);
+  padding: 4px 8px;
+  letter-spacing: .02em;
+}
+
+/* Right: about text */
+.abouttext {
+  flex: 1 1 280px;
+  max-width: 520px;
+  background: #fff;
+  color: #222;
+  padding: 28px 28px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+}
+
+.abouttext .titl {
+  font-size: 1.4rem;
+  color: #222;
+  margin-bottom: 4px;
+}
+
+.abouttext p {
+  font-size: .92rem;
+  line-height: 1.65;
+  color: #444;
+}
+
+/* Social icons in about / contact */
+.abouttext i,
+.tect i {
+  font-size: 1.4rem;
+  margin-right: 12px;
+  color: #333;
+  transition: color .2s;
+}
+.abouttext i:hover,
+.tect i:hover { color: #00a5a8; }
+
+/* =============================================
+   MY WORK section
+   ============================================= */
+.main > h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #333;
+  letter-spacing: .01em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* ---- Project card ---- */
+.box {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 6px rgba(0,0,0,.07);
+  transition: transform .2s, box-shadow .2s;
+}
+.box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,.13);
+}
+
+/* Coloured thumbnail placeholder */
+.tit {
+  padding: 40px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 130px;
+}
+
+.tit h3 {
+  color: #fff;
+  font-size: 1rem;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* Six distinct colours matching the mockup */
+.box:nth-child(1) .tit { background-color: #c0392b; }
+.box:nth-child(2) .tit { background-color: #6c3483; }
+.box:nth-child(3) .tit { background-color: #27ae60; }
+.box:nth-child(4) .tit { background-color: #9b59b6; }
+.box:nth-child(5) .tit { background-color: #e67e22; }
+.box:nth-child(6) .tit { background-color: #2e86c1; }
+
+/* Project name + GitHub link row */
+.projname {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px 4px;
+  gap: 8px;
+}
+
+.projname h4 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: .88rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.projname i {
+  font-size: 1rem;
+  color: #666;
+  transition: color .2s;
+}
+.projname i:hover { color: #000; }
+
+/* Description */
+.disc {
+  padding: 4px 12px 14px;
+}
+
+.disc p {
+  font-size: .82rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* =============================================
+   CONTACT section
+   ============================================= */
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  justify-content: center;
+  min-height: 220px;
+}
+
+/* Left: text */
+.tect {
+  flex: 1 1 260px;
+  max-width: 420px;
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 6px;
+  color: #fff;
+}
+
+.tect h2 {
+  font-size: 1.5rem;
+  margin-bottom: 6px;
+}
+
+.tect h4 {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+  font-size: .9rem;
+  color: rgba(255,255,255,.9);
+}
+
+.tect i {
+  font-size: 1.4rem;
+  color: #fff;
+  margin-right: 10px;
+  margin-top: 12px;
+  opacity: .9;
+  transition: opacity .2s;
+}
+.tect i:hover { opacity: 1; }
+
+/* Right: photo */
+.img {
+  flex: 0 0 auto;
+  padding: 0;
+}
+
+.img img {
+  display: block;
+  width: 280px;
+  height: 100%;
+  min-height: 220px;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* =============================================
+   RESPONSIVE — Tablet  (≤ 900px → 2 columns)
+   ============================================= */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .imgpart img,
+  .img img {
+    width: 220px;
+  }
+}
+
+/* =============================================
+   RESPONSIVE — Mobile  (≤ 600px → 1 column)
+   ============================================= */
+@media (max-width: 600px) {
+  /* About */
+  .aboutme {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .imgpart img {
+    width: 100%;
+    min-height: 240px;
+    object-position: top;
+  }
+
+  .name {
+    font-size: 1.1rem;
+  }
+
+  .abouttext {
+    max-width: 100%;
+    padding: 20px 18px;
+  }
+
+  /* Grid */
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .main {
+    padding: 24px 16px 36px;
+  }
+
+  /* Contact */
+  .contact {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tect {
+    max-width: 100%;
+    padding: 28px 20px 20px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .img img {
+    width: 100%;
+    min-height: 200px;
+  }
+
+}
+
+.use{
+    display:flex;
+}
