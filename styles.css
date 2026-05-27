@@ -1,0 +1,68 @@
+.contact, .aboutme{
+    background-color: teal;
+}
+.main{
+    background-color: lightgrey;
+     padding:15px;
+}
+
+
+.grid{
+    display:flex;
+    flex-wrap: wrap;
+
+}
+
+.box{
+    border:1px solid black;
+    margin:2vw;
+
+}
+
+.tit{
+    background-color: blue;
+    padding:5px;
+}
+.projname{
+    display: flex;
+    margin: 2px;
+}
+
+img{
+    width: 250px;
+    height: auto;
+}
+
+.aboutme{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+}
+
+.imgpart{
+    color:white;
+    padding:15px;
+}
+
+.contact{
+    display:flex;
+    flex-wrap: wrap;
+}
+.img{
+    padding:15px;
+}
+.tect{
+    padding:15px;
+    display: flex;
+    
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; /* Centers horizontally */
+  align-items: center;
+  max-width: 350px;
+  
+}
+.abouttext{
+    max-width: 350px;
+}
